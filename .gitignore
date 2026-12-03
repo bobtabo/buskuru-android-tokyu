@@ -1,0 +1,35 @@
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE (Android Studio / IntelliJ)
+*.iml
+/.idea/
+
+# Eclipse
+.classpath
+.project
+.settings/
+bin/
+gen/
+
+# Gradle / build outputs
+.gradle/
+/build/
+/app/build/
+/captures/
+.externalNativeBuild/
+.cxx/
+*.apk.idsig
+/app/release/
+/release/buskuru-tokyu.apk
+
+# Local configuration
+/local.properties
+
+# Signing keys
+*.keystore
+*.jks
+
+# Logs
+*.log
