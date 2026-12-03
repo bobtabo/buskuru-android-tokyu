@@ -1,4 +1,4 @@
-# <img src="app/src/main/res/drawable/icon.png" width="48" height="48" align="center" alt="バスくる アイコン" /> バスくる
+# <img src="app/src/main/res/drawable/icon.png" width="48" height="48" style="margin-top:-4px;vertical-align:middle;"alt="バスくる アイコン" /> バスくる
 
 ※本リポジトリは、過去にGoogle Playにて公開・運用していた個人開発Androidアプリです。<br/>
 当時の開発状況は [開発ブログ](https://bobtabo.hatenadiary.org/)、EclipseからAndroid Studioへの移行ナレッジは [Qiita記事](https://qiita.com/_bobtabo_/items/61967108e159743a3963) にて公開しています
