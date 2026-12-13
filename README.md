@@ -1,3 +1,20 @@
+<p align="center">
+<a href="https://developer.android.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/android/android-original-wordmark.svg" height="72" alt="Android"></a>
+&nbsp;&nbsp;
+<a href="https://www.java.com/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original-wordmark.svg" height="72" alt="Java"></a>
+&nbsp;&nbsp;
+<a href="https://gradle.org/" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/gradle/gradle-original-wordmark.svg" height="72" alt="Gradle"></a>
+</p>
+
+<p align="center">
+<a href="https://developer.android.com/tools/releases/platforms"><img src="https://img.shields.io/badge/Android_SDK-14_~_28-3DDC84?logo=android&logoColor=white" alt="Android SDK 14 ~ 28"></a>
+<a href="https://developer.android.com/build/releases/past-releases"><img src="https://img.shields.io/badge/Android_Gradle_Plugin-3.6.3-3DDC84?logo=android&logoColor=white" alt="Android Gradle Plugin 3.6.3"></a>
+<a href="https://gradle.org/releases/"><img src="https://img.shields.io/badge/Gradle-5.6.4-02303A?logo=gradle&logoColor=white" alt="Gradle 5.6.4"></a>
+<a href="https://www.java.com/"><img src="https://img.shields.io/badge/Java-007396?logo=openjdk&logoColor=white" alt="Java"></a>
+</p>
+
+---
+
 # <img src="app/src/main/res/drawable/icon.png" height="30" style="margin-top:-4px;vertical-align:middle;" alt="バスくる" /> バスくる
 
 ※本リポジトリは、過去にGoogle Playにて公開・運用していた個人開発Androidアプリです。<br/>
